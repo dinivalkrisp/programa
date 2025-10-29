@@ -1,0 +1,50 @@
+.reusable-btn {
+  border: none;
+  border-radius: 7px;
+  padding: 0.7rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(225,6,0,0.09);
+  outline: none;
+}
+
+.reusable-btn-primary {
+  background: #e10600;
+  color: #fff;
+}
+.reusable-btn-primary:hover,
+.reusable-btn-primary:focus {
+  background: #b80000;
+}
+
+.reusable-btn-secondary {
+  background: #232325;
+  color: #e10600;
+  border: 1.5px solid #e10600;
+}
+.reusable-btn-secondary:hover,
+.reusable-btn-secondary:focus {
+  background: #18181a;
+  color: #fff;
+}
+
+.reusable-btn-danger {
+  background: #232323;
+  color: #ff6b6b;
+  border: 1.5px solid #ff6b6b;
+}
+.reusable-btn-danger:hover,
+.reusable-btn-danger:focus {
+  background: #b80000;
+  color: #fff;
+}
+
+.reusable-btn:disabled {
+  background: #444;
+  color: #bbb;
+  cursor: not-allowed;
+  box-shadow: none;
+}

@@ -1,0 +1,33 @@
+/* Main global styles for the app */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  background: #18181a;
+  color: #fff;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: #44aaff;
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  text-decoration: underline;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  background: #232325;
+}
+::-webkit-scrollbar-thumb {
+  background: #353539;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e10600;
+}

@@ -1,0 +1,172 @@
+.adminpanel-root {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.adminpanel-form-section {
+  background: #1e1e22;
+  border-radius: 17px;
+  box-shadow: 0 3px 24px 0 rgba(0,0,0,0.18);
+  padding: 2.2rem 2rem 2.1rem 2rem;
+  min-width: 330px;
+  width: 370px;
+  display: flex;
+  flex-direction: column;
+}
+
+.adminpanel-form-section h3 {
+  color: #e10600;
+  font-size: 1.18rem;
+  margin-bottom: 1.2rem;
+}
+
+.adminpanel-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.adminpanel-form input,
+.adminpanel-form select {
+  padding: 0.7rem;
+  border-radius: 7px;
+  border: 1px solid #28282d;
+  background: #353539;
+  color: #fff;
+  font-size: 1.02rem;
+  outline: none;
+  margin-bottom: 0;
+  transition: border-color 0.2s;
+}
+.adminpanel-form input:focus,
+.adminpanel-form select:focus {
+  border-color: #e10600;
+}
+
+.adminpanel-form-btns {
+  display: flex;
+  gap: 0.7rem;
+  margin-top: 0.2rem;
+}
+.adminpanel-form-btns button {
+  background: #e10600;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 0.7rem 1.1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.adminpanel-form-btns button.cancel {
+  background: #222;
+  color: #ccc;
+}
+.adminpanel-form-btns button:hover,
+.adminpanel-form-btns button:focus {
+  background: #b80000;
+}
+.adminpanel-form-btns button.cancel:hover,
+.adminpanel-form-btns button.cancel:focus {
+  background: #444;
+  color: #fff;
+}
+.adminpanel-feedback {
+  background: #29292b;
+  color: #e10600;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin-top: 0.9rem;
+  text-align: center;
+  font-size: 1.04rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border: 1px solid #e10600;
+}
+
+.adminpanel-users-section {
+  flex: 1;
+  background: #232325;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px 0 rgba(0,0,0,0.13);
+  border: 1.5px solid #353535;
+  padding: 1.3rem 1.5rem 1.3rem 1.5rem;
+  margin-left: 2rem;
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+}
+
+.adminpanel-users-section h3 {
+  color: #e10600;
+  font-size: 1.13rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.adminpanel-users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 100%;
+}
+
+.adminpanel-users-vacio {
+  color: #bbb;
+  background: none;
+  border: none;
+  font-style: italic;
+  text-align: center;
+  padding: 1.1rem;
+}
+
+.adminpanel-user-row {
+  background: #18181a;
+  border-radius: 8px;
+  padding: 0.7rem 1.1rem;
+  color: #f5f5f5;
+  border: 1px solid #252527;
+  word-break: break-word;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.adminpanel-user-rol {
+  color: #e10600;
+  font-weight: 500;
+  margin-left: 6px;
+}
+.adminpanel-user-actions {
+  display: flex;
+  gap: 0.7rem;
+}
+.adminpanel-user-actions button {
+  background: #e10600;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.adminpanel-user-actions button.delete {
+  background: #232323;
+  color: #ff6b6b;
+}
+.adminpanel-user-actions button:hover,
+.adminpanel-user-actions button:focus {
+  background: #b80000;
+}
+.adminpanel-user-actions button.delete:hover,
+.adminpanel-user-actions button.delete:focus {
+  background: #444;
+  color: #fff;
+}

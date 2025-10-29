@@ -1,0 +1,126 @@
+:root {
+  --color-primary: #e10600; /* Rojo KM */
+  --color-dark: #18181a;
+  --color-bg: #19191d;
+  --color-light: #fff;
+  --color-gray: #333;
+  --color-border: #2a2a2a;
+  --color-error: #ff3b3b;
+}
+
+.login-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--color-dark) 65%, var(--color-primary) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: var(--color-bg);
+  border-radius: 18px;
+  box-shadow: 0 6px 32px 0 rgba(0,0,0,0.45);
+  padding: 2.5rem 2.5rem 1.5rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 350px;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+}
+
+.login-logo {
+  width: 120px;
+  margin-bottom: 1.5rem;
+}
+
+.login-title {
+  color: var(--color-light);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.login-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: var(--color-gray);
+  border: 1px solid var(--color-border);
+  color: var(--color-light);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.login-input:focus {
+  border-color: var(--color-primary);
+}
+
+.login-password-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.login-show-password {
+  background: none;
+  border: none;
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  color: #bbb;
+  cursor: pointer;
+  outline: none;
+}
+
+.login-btn {
+  background: var(--color-primary);
+  color: var(--color-light);
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 6px rgba(225,6,0,0.13);
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.2s;
+}
+
+.login-btn:hover,
+.login-btn:focus {
+  background: #c00400;
+}
+
+.login-error {
+  color: var(--color-error);
+  background: #2d1111;
+  border-radius: 7px;
+  padding: 0.5rem 0.8rem;
+  margin-top: -0.7rem;
+  margin-bottom: 0.3rem;
+  text-align: center;
+  font-size: 0.97rem;
+}
+
+.login-footer {
+  width: 100%;
+  margin-top: 1.7rem;
+  text-align: center;
+  color: #888;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
